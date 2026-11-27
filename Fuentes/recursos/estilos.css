@@ -1,0 +1,27 @@
+body {
+    background-color: #24182e;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+h1 {
+    color: #ffc6d9;
+    font-size: 100px;
+    text-align: center;
+}
+h2 {
+    color: #ffdabd;
+    font-size: 40px;
+}
+li {
+    text-align: justify;
+    line-height: 1.6;
+}
+a {
+    color: #ffc6d9;
+    text-decoration: underline;
+}
+
+
